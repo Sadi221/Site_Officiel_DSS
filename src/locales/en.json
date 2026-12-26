@@ -39,10 +39,42 @@
     "badge": "Our impact",
     "title": "Concrete actions,\nmeasurable results",
     "stats": {
-      "founded": { "label": "Founded in Paris", "desc": "Non-profit association" },
-      "pillars": { "label": "Action pillars", "desc": "Health, Agriculture, Climate" },
-      "hospitals": { "label": "Partner hospitals", "desc": "Fann & Dalal Jamm, Dakar" },
-      "transparency": { "label": "Transparency", "desc": "Every donation tracked in real time" }
+      "founded": {
+        "label": "Founded in Paris",
+        "desc": "Non-profit association"
+      },
+      "pillars": {
+        "label": "Action pillars",
+        "desc": "Health, Agriculture, Climate"
+      },
+      "hospitals": {
+        "label": "Partner hospitals",
+        "desc": "Fann & Dalal Jamm, Dakar"
+      },
+      "transparency": {
+        "label": "Transparency",
+        "desc": "Every donation tracked in real time"
+      }
+    }
+  },
+  "objectives": {
+    "badge": "Our goals",
+    "title": "Our ambition\nfor the years ahead",
+    "note": "Goals we've set ourselves — not yet reached.",
+    "tag": "Goal",
+    "stats": {
+      "patients": {
+        "label": "Patients to help",
+        "desc": "Our mid-term target"
+      },
+      "donors": {
+        "label": "Donors to mobilize",
+        "desc": "A community of solidarity"
+      },
+      "structures": {
+        "label": "Partner health facilities",
+        "desc": "2 hospitals · 3 health centers"
+      }
     }
   },
   "projects": {
@@ -76,10 +108,22 @@
     "ctaDonate": "Donate →",
     "ctaCases": "View cases",
     "features": {
-      "mobile": { "title": "Android mobile app", "desc": "Available on Google Play" },
-      "payment": { "title": "Secure payment", "desc": "Wave, Orange Money, Visa/Mastercard" },
-      "hospitals": { "title": "Verified hospitals", "desc": "Certified partners in Senegal" },
-      "transparent": { "title": "100% transparent", "desc": "Every donation tracked in real time" }
+      "mobile": {
+        "title": "Android mobile app",
+        "desc": "Available on Google Play"
+      },
+      "payment": {
+        "title": "Secure payment",
+        "desc": "Wave, Orange Money, Visa/Mastercard"
+      },
+      "hospitals": {
+        "title": "Verified hospitals",
+        "desc": "Certified partners in Senegal"
+      },
+      "transparent": {
+        "title": "100% transparent",
+        "desc": "Every donation tracked in real time"
+      }
     }
   },
   "workflow": {
@@ -89,12 +133,30 @@
     "ctaText": "Ready to help a Senegalese patient today?",
     "ctaBtn": "View open requests →",
     "steps": {
-      "s1": { "title": "Medical request", "desc": "A hospitalised patient needs financial help for their care. The partner hospital identifies the need." },
-      "s2": { "title": "DSS validation", "desc": "Our team reviews each case: medical urgency, financial situation, approved partner structure." },
-      "s3": { "title": "Publication", "desc": "The validated request is published on Jappoo Faju with the patient's pseudonym and medical details." },
-      "s4": { "title": "Mobilisation", "desc": "Donors choose the patient they wish to help and make a secure online donation." },
-      "s5": { "title": "Care", "desc": "Funding is paid directly to the hospital. The patient receives the care they need." },
-      "s6": { "title": "Traceability", "desc": "Every donation is documented and reported. Full transparency for donors and partners." }
+      "s1": {
+        "title": "Medical request",
+        "desc": "A hospitalised patient needs financial help for their care. The partner hospital identifies the need."
+      },
+      "s2": {
+        "title": "DSS validation",
+        "desc": "Our team reviews each case: medical urgency, financial situation, approved partner structure."
+      },
+      "s3": {
+        "title": "Publication",
+        "desc": "The validated request is published on Jappoo Faju with the patient's pseudonym and medical details."
+      },
+      "s4": {
+        "title": "Mobilisation",
+        "desc": "Donors choose the patient they wish to help and make a secure online donation."
+      },
+      "s5": {
+        "title": "Care",
+        "desc": "Funding is paid directly to the hospital. The patient receives the care they need."
+      },
+      "s6": {
+        "title": "Traceability",
+        "desc": "Every donation is documented and reported. Full transparency for donors and partners."
+      }
     }
   },
   "donation": {
@@ -102,9 +164,9 @@
     "title": "Support our work",
     "description": "Every donation directly funds our health and sustainable development programmes in Senegal. Choose your amount below.",
     "widget": {
-      "5":     "A solidarity gesture",
-      "10":    "A concrete impact",
-      "20":    "A strong support",
+      "5": "A solidarity gesture",
+      "10": "A concrete impact",
+      "20": "A strong support",
       "libre": "I choose my amount",
       "libreLabel": "Custom",
       "secure": "🔒 Secure payment by Stripe"
@@ -118,18 +180,34 @@
     "ctaTitle": "Are you a healthcare facility?",
     "ctaDesc": "Join the DSS network and give your patients access to medical solidarity donations.",
     "ctaBtn": "Become a partner →",
-    "fann": { "name": "Fann Hospital", "desc": "National university hospital of reference, pioneer in welcoming and treating vulnerable patients." },
-    "dalalJamm": { "name": "Dalal Jamm", "desc": "Healthcare institution committed to universal access to care, a key partner of the Jappoo Faju initiative." }
+    "fann": {
+      "name": "Fann Hospital",
+      "desc": "National university hospital of reference, pioneer in welcoming and treating vulnerable patients."
+    },
+    "dalalJamm": {
+      "name": "Dalal Jamm",
+      "desc": "Healthcare institution committed to universal access to care, a key partner of the Jappoo Faju initiative."
+    }
   },
   "team": {
     "badge": "The association",
     "title": "A recognised organisation",
     "description": "DSS is a French non-profit association (loi 1901) registered with the Paris Police Prefecture under number W751251475.",
     "infos": {
-      "regNum": { "label": "Registration number" },
-      "declDate": { "label": "Declaration date", "value": "11 March 2019" },
-      "address": { "label": "Registered office" },
-      "status": { "label": "Legal status", "value": "Non-profit association\n(loi 1901)" }
+      "regNum": {
+        "label": "Registration number"
+      },
+      "declDate": {
+        "label": "Declaration date",
+        "value": "11 March 2019"
+      },
+      "address": {
+        "label": "Registered office"
+      },
+      "status": {
+        "label": "Legal status",
+        "value": "Non-profit association\n(loi 1901)"
+      }
     }
   },
   "contact": {

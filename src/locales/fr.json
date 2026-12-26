@@ -39,10 +39,42 @@
     "badge": "Notre impact",
     "title": "Des actions concrètes,\ndes résultats mesurables",
     "stats": {
-      "founded": { "label": "Fondée à Paris", "desc": "Association loi 1901" },
-      "pillars": { "label": "Piliers d'action", "desc": "Santé, Agriculture, Climat" },
-      "hospitals": { "label": "Hôpitaux partenaires", "desc": "Fann & Dalal Jamm, Dakar" },
-      "transparency": { "label": "Transparence", "desc": "Chaque don tracé en temps réel" }
+      "founded": {
+        "label": "Fondée à Paris",
+        "desc": "Association loi 1901"
+      },
+      "pillars": {
+        "label": "Piliers d'action",
+        "desc": "Santé, Agriculture, Climat"
+      },
+      "hospitals": {
+        "label": "Hôpitaux partenaires",
+        "desc": "Fann & Dalal Jamm, Dakar"
+      },
+      "transparency": {
+        "label": "Transparence",
+        "desc": "Chaque don tracé en temps réel"
+      }
+    }
+  },
+  "objectives": {
+    "badge": "Nos objectifs",
+    "title": "Notre ambition\npour les prochaines années",
+    "note": "Des objectifs que nous nous sommes fixés — pas encore atteints.",
+    "tag": "Objectif",
+    "stats": {
+      "patients": {
+        "label": "Patients à aider",
+        "desc": "Notre cap à moyen terme"
+      },
+      "donors": {
+        "label": "Donateurs à mobiliser",
+        "desc": "Une communauté solidaire"
+      },
+      "structures": {
+        "label": "Structures de santé partenaires",
+        "desc": "2 hôpitaux · 3 centres de santé"
+      }
     }
   },
   "projects": {
@@ -76,10 +108,22 @@
     "ctaDonate": "Faire un don →",
     "ctaCases": "Voir les cas",
     "features": {
-      "mobile": { "title": "Application mobile Android", "desc": "Disponible sur Google Play" },
-      "payment": { "title": "Paiement sécurisé", "desc": "Wave, Orange Money, Visa/Mastercard" },
-      "hospitals": { "title": "Hôpitaux validés", "desc": "Partenaires certifiés au Sénégal" },
-      "transparent": { "title": "100% transparent", "desc": "Chaque don tracé en temps réel" }
+      "mobile": {
+        "title": "Application mobile Android",
+        "desc": "Disponible sur Google Play"
+      },
+      "payment": {
+        "title": "Paiement sécurisé",
+        "desc": "Wave, Orange Money, Visa/Mastercard"
+      },
+      "hospitals": {
+        "title": "Hôpitaux validés",
+        "desc": "Partenaires certifiés au Sénégal"
+      },
+      "transparent": {
+        "title": "100% transparent",
+        "desc": "Chaque don tracé en temps réel"
+      }
     }
   },
   "workflow": {
@@ -89,12 +133,30 @@
     "ctaText": "Prêt à aider un patient sénégalais aujourd'hui ?",
     "ctaBtn": "Voir les demandes en cours →",
     "steps": {
-      "s1": { "title": "Demande médicale", "desc": "Un patient hospitalisé a besoin d'aide financière pour ses soins. L'hôpital partenaire identifie le besoin." },
-      "s2": { "title": "Validation DSS", "desc": "Notre équipe examine chaque dossier : urgence médicale, situation financière, structure partenaire agréée." },
-      "s3": { "title": "Publication", "desc": "La demande validée est publiée sur Jappoo Faju avec le pseudonyme du patient et les détails médicaux." },
-      "s4": { "title": "Mobilisation", "desc": "Les donateurs choisissent le patient qu'ils souhaitent aider et effectuent un don sécurisé en ligne." },
-      "s5": { "title": "Soins", "desc": "Le financement est versé directement à l'hôpital. Le patient reçoit les soins dont il a besoin." },
-      "s6": { "title": "Traçabilité", "desc": "Chaque don est documenté et rapporté. Transparence totale pour les donateurs et les partenaires." }
+      "s1": {
+        "title": "Demande médicale",
+        "desc": "Un patient hospitalisé a besoin d'aide financière pour ses soins. L'hôpital partenaire identifie le besoin."
+      },
+      "s2": {
+        "title": "Validation DSS",
+        "desc": "Notre équipe examine chaque dossier : urgence médicale, situation financière, structure partenaire agréée."
+      },
+      "s3": {
+        "title": "Publication",
+        "desc": "La demande validée est publiée sur Jappoo Faju avec le pseudonyme du patient et les détails médicaux."
+      },
+      "s4": {
+        "title": "Mobilisation",
+        "desc": "Les donateurs choisissent le patient qu'ils souhaitent aider et effectuent un don sécurisé en ligne."
+      },
+      "s5": {
+        "title": "Soins",
+        "desc": "Le financement est versé directement à l'hôpital. Le patient reçoit les soins dont il a besoin."
+      },
+      "s6": {
+        "title": "Traçabilité",
+        "desc": "Chaque don est documenté et rapporté. Transparence totale pour les donateurs et les partenaires."
+      }
     }
   },
   "donation": {
@@ -102,9 +164,9 @@
     "title": "Soutenez nos actions",
     "description": "Chaque don finance directement nos programmes de santé et de développement durable au Sénégal. Choisissez votre montant ci-dessous.",
     "widget": {
-      "5":     "Un geste solidaire",
-      "10":    "Un impact concret",
-      "20":    "Un soutien fort",
+      "5": "Un geste solidaire",
+      "10": "Un impact concret",
+      "20": "Un soutien fort",
       "libre": "Je choisis mon montant",
       "libreLabel": "Libre",
       "secure": "🔒 Paiement sécurisé par Stripe"
@@ -118,18 +180,34 @@
     "ctaTitle": "Vous êtes un établissement de santé ?",
     "ctaDesc": "Rejoignez le réseau DSS et permettez à vos patients d'accéder aux dons de solidarité médicale.",
     "ctaBtn": "Devenir partenaire →",
-    "fann": { "name": "Hôpital Fann", "desc": "Centre hospitalier universitaire de référence nationale, pionnier dans l'accueil et le traitement des patients vulnérables." },
-    "dalalJamm": { "name": "Dalal Jamm", "desc": "Établissement de santé engagé dans l'accès aux soins pour tous, partenaire clé de l'initiative Jappoo Faju." }
+    "fann": {
+      "name": "Hôpital Fann",
+      "desc": "Centre hospitalier universitaire de référence nationale, pionnier dans l'accueil et le traitement des patients vulnérables."
+    },
+    "dalalJamm": {
+      "name": "Dalal Jamm",
+      "desc": "Établissement de santé engagé dans l'accès aux soins pour tous, partenaire clé de l'initiative Jappoo Faju."
+    }
   },
   "team": {
     "badge": "L'association",
     "title": "Une organisation reconnue",
     "description": "DSS est une association loi 1901 déclarée à la Préfecture de Police de Paris, enregistrée sous le numéro W751251475.",
     "infos": {
-      "regNum": { "label": "Numéro d'enregistrement" },
-      "declDate": { "label": "Date de déclaration", "value": "11 mars 2019" },
-      "address": { "label": "Siège social" },
-      "status": { "label": "Statut juridique", "value": "Association loi 1901\nà but non lucratif" }
+      "regNum": {
+        "label": "Numéro d'enregistrement"
+      },
+      "declDate": {
+        "label": "Date de déclaration",
+        "value": "11 mars 2019"
+      },
+      "address": {
+        "label": "Siège social"
+      },
+      "status": {
+        "label": "Statut juridique",
+        "value": "Association loi 1901\nà but non lucratif"
+      }
     }
   },
   "contact": {
